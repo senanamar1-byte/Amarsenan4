@@ -1,0 +1,6 @@
+{
+  "name": "مبدع",
+  "description": "مساحة عمل ومونتاج الفيديو السريع ومؤثرات الحركة والصوت المتقدمة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
